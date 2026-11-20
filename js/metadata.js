@@ -6,8 +6,8 @@
   'use strict';
 
   const DEFAULT_METADATA = {
-    version: "2.1.1",
-    version_code: "73",
+    version: "2.1.2",
+    version_code: "113",
     app_id: "io.github.arglax.configpatcher",
     app_size: "6 MB",
     release_url: "https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases",
@@ -79,7 +79,7 @@
   }
 
   function applyMetadataToDOM(meta) {
-    const cleanVersion = (meta.version || '2.1.1').replace(/^v/i, '');
+    const cleanVersion = (meta.version || '2.1.2').replace(/^v/i, '');
     const versionWithV = 'v' + cleanVersion;
 
     document.querySelectorAll('[data-meta]').forEach((el) => {

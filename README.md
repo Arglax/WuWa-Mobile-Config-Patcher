@@ -2,7 +2,7 @@
 
 A light-weight (11 MB) Android application to improve streamlining of the quality of life in applying mobile configuration for Wuthering Waves.
 
-[![Download WuWa Config Patcher](https://img.shields.io/badge/Download-WuWa%20Config%20Patcher%20v2.1.1-brightgreen?style=plastic&logo=android)](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases)  
+[![Download WuWa Config Patcher](https://img.shields.io/badge/Download-WuWa%20Config%20Patcher%20v2.1.2-brightgreen?style=plastic&logo=android)](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases)  
 
 Config Patcher Video Walkthrough : [YoutubeLink](https://youtu.be/-__77wGs5hU?si=zGrH1JYuB77k2uqZ)
 
@@ -14,12 +14,12 @@ Config Patcher Video Walkthrough : [YoutubeLink](https://youtu.be/-__77wGs5hU?si
 >[!NOTE]
 > 1. Report all bugs in-app, through Discord, or through an issue submission here.  
 > 2. Config-related reports will not be entertained here. Only app/patcher-related issues.  
-> 3. **v2.1.1 (versionCode 86), the final version:** This is the finished state of the app and no further updates are planned. It fixes the Game Resizer, which did not work at all on Android 13 in 2.1.0 and offered resolution settings that some phones silently refused. **If you are on Android 13, you need this build.**
+> 3. **v2.1.2 (versionCode 113):** A maintenance release with no new features. It adds mirror fallback for preset syncing, Shizuku auto recovery, atomic file writes and unified resolution scaling across Android 13 to 15, stops large game logs from crashing the app, and fixes a false App Doctor write access error.
 
 ---
 
 <details>
-<summary><strong>✨ Key Features (v2.1.1)</strong> (click to expand)</summary>
+<summary><strong>✨ Key Features (v2.1.2)</strong> (click to expand)</summary>
 
 <br>
 

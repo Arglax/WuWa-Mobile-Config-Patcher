@@ -87,7 +87,8 @@
       url: "pages/config-selector.html",
       keywords: "config selector which preset should i use what config for my phone device tier potato low end mid end high end flagship score 0 100 gpu chipset ram memory recommendation recommended for you best fit estimated matched curated device list lookup search phone kodoupulse kudoupulse mythos overdrive stable config a high-end b mid-end c low-end high-visual z_experimental performance config_1 config_2 potato config vulkan variant version universal default in-game toggle auto open after sync first launch not in the synced repository",
       snippet: "Rates your device from its GPU, chipset and memory, sorts it into one of five tiers, and ranks only the presets that suit it."
-    },
+    },
+
     {
       title: "Game Resizer: Resolution Scaling",
       section: "Core Workflows",
@@ -155,8 +156,8 @@
       title: "GitHub Releases (Latest Downloads)",
       section: "Downloads",
       url: "https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases",
-      keywords: "download apk release update github releases patcher v2.1.1 versionCode 86 latest release",
-      snippet: "Download the latest APK release (v2.1.1) of WuWa Mobile Config Patcher from the official GitHub Releases repository."
+      keywords: "download apk release update github releases patcher v2.1.2 versionCode 113 latest release",
+      snippet: "Download the latest APK release (v2.1.2) of WuWa Mobile Config Patcher from the official GitHub Releases repository."
     }
   ];
 

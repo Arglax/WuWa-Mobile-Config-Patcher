@@ -2,11 +2,11 @@
 
 A light-weight (11 MB) Android application to improve streamlining of the quality of life in applying mobile configuration for Wuthering Waves.
 
-[![Download WuWa Config Patcher](https://img.shields.io/badge/Download-WuWa%20Config%20Patcher%20v2.1.2-brightgreen?style=plastic&logo=android)](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases)  
+[![Download WuWa Config Patcher](https://img.shields.io/badge/Download-WuWa%20Config%20Patcher%20v2.1.3-brightgreen?style=plastic&logo=android)](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases)  
 
 Config Patcher Video Walkthrough : [YoutubeLink](https://youtu.be/-__77wGs5hU?si=zGrH1JYuB77k2uqZ)
 
-## 📚 Documentation & Releases
+## ðŸ“š Documentation & Releases
 
 - **Documentation Website:** [https://arglax.github.io/WuWa-Mobile-Config-Patcher/](https://arglax.github.io/WuWa-Mobile-Config-Patcher/)
 - **Latest Releases & Downloads:** [https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases](https://github.com/Arglax/WuWa-Mobile-Config-Patcher/releases)
@@ -14,17 +14,18 @@ Config Patcher Video Walkthrough : [YoutubeLink](https://youtu.be/-__77wGs5hU?si
 >[!NOTE]
 > 1. Report all bugs in-app, through Discord, or through an issue submission here.  
 > 2. Config-related reports will not be entertained here. Only app/patcher-related issues.  
-> 3. **v2.1.2 (versionCode 113):** A maintenance release with no new features. It adds mirror fallback for preset syncing, Shizuku auto recovery, atomic file writes and unified resolution scaling across Android 13 to 15, stops large game logs from crashing the app, and fixes a false App Doctor write access error.
+> 3. **v2.1.3 (versionCode 114):** A maintenance release adding Chinese (CN) client support (`com.kurogame.mingchao` and `com.kurogame.mingchao.bilibili`) with a Game Client selector in Settings, fixing the 10 MB+ large log confirmation dialog, adding a "Decrypt full log" option, and hardening tail-slice and Root log decryption.
 
 ---
 
 <details>
-<summary><strong>✨ Key Features (v2.1.2)</strong> (click to expand)</summary>
+<summary><strong>âœ¨ Key Features (v2.1.3)</strong> (click to expand)</summary>
 
 <br>
 
 | Feature | Description |
 |---|---|
+| **Chinese (CN) Client Support & Client Picker** | Full support for Official CN (`com.kurogame.mingchao`) and Bilibili CN (`com.kurogame.mingchao.bilibili`) alongside Global and regional builds, with a Game Client selector in Settings (Auto-detect or manual selection). |
 | **Game Resizer** | Sets the resolution the game renders at, with a slider or one tap buttons for 360p, 480p, 720p and more, or any custom height your screen can reach. Uses Android's per-app game setting, so your phone's display and every other app are untouched. Needs Android 13+. |
 | **Config Selector** | Reads your GPU, chipset and memory, scores the device out of 100, and ranks only the presets worth running on it. The list of configs is read from this repository, so new community configs appear without an app update. |
 | **Flagged CVars & Garbage Collection Guard** | Identifies risky or unsafe Unreal Engine CVars and guards memory with automated Garbage Collection management. |
@@ -38,10 +39,10 @@ Config Patcher Video Walkthrough : [YoutubeLink](https://youtu.be/-__77wGs5hU?si
 | **Refactored ViewModel Architecture** | Completely decoupled state management architecture with MainViewModel controlling repository syncing and patch application with zero memory leaks. |
 | **App Doctor (Self-Diagnose & Repair)** | Automated system diagnostic tool in Utilities > Common that audits elevated access, game installation, storage paths, repository health, and auto-fixes safe issues. |
 | **Helpful Action Failure Popups** | Failures (such as lost Shizuku service, unselected files, or missing logs) provide actionable remediation steps rather than vague messages or silent skips. |
-| **App-Wide Multi-Language Support** | Every screen, button, dialog, and tab is 100% translatable across 12 languages (English, 简体中文, 繁體中文, 日本語, 한국어, Español, Português, Bahasa Indonesia, Tiếng Việt, Tagalog/Filipino, and العربية). |
+| **App-Wide Multi-Language Support** | Every screen, button, dialog, and tab is 100% translatable across 12 languages (English, ç®€ä½“ä¸­æ–‡, ç¹é«”ä¸­æ–‡, æ—¥æœ¬èªž, í•œêµ­ì–´, EspaÃ±ol, PortuguÃªs, Bahasa Indonesia, Tiáº¿ng Viá»‡t, Tagalog/Filipino, and Ø§Ù„Ø¹Ø±Ø¨ÙŠØ©). |
 | **1-Click Patching** | Uses Shizuku, AXManager, or Root to write game configurations directly to protected game data folders with or without root access. |
 | **Safe Revert (Triple Guard)** | Restore stock game files instantly using 3-step triple-guarded revert options to clear modified `.ini` configurations securely. |
-| **Multi-Backend Log Decryptor** | 1-tap log decryption supporting direct file access, Shizuku, and Root shell across all 7 regional game package variants (Global, Bilibili, Kuro, TW, JP, KR). |
+| **Multi-Backend Log Decryptor** | 1-tap log decryption supporting direct file access, Shizuku, AXManager, and Root shell across all 9 game package variants (Global, Official CN, Bilibili CN, Bilibili, Kuro, TW, JP, KR), with a 10 MB+ "Decrypt full log" option and reliable tail-slice decryption. |
 | **Advanced Multi-Select Patching** | Freely select specific combinations of `.ini` files to patch (`Engine.ini`, `DeviceProfiles.ini`, `Scalability.ini`, `GameUserSettings.ini`), or use the quick toggle to apply everything at once. |
 | **Flexible Config Sources** | Load configurations from direct download URLs (`.zip`), local directories, custom online repositories, or your active game folder. |
 | **Snappier Repository Syncing** | Repository updates and asset downloads share the app's network connection more efficiently for faster syncing. |
@@ -56,7 +57,7 @@ Config Patcher Video Walkthrough : [YoutubeLink](https://youtu.be/-__77wGs5hU?si
 
 ---
 
-## 🛠 Prerequisites
+## ðŸ›  Prerequisites
 >[!IMPORTANT]
 > ### Minimum
 > - **Android 11 (API 30)** or higher (**Android 13 / API 33** for the Game Resizer)
@@ -79,7 +80,7 @@ This app requires **[Shizuku](https://shizuku.rikka.app/) / [Shizuku_GitHub](htt
 ---
 
 <details>
-<summary><strong>📖 Usage Guide</strong> (click to expand)</summary>
+<summary><strong>ðŸ“– Usage Guide</strong> (click to expand)</summary>
 
 <br>
 
@@ -130,7 +131,7 @@ Tap **Revert to Vanilla**, confirm the 3-step guard prompt, and you're back to s
 
 Switch the repository source to **Custom Online Repository** and paste in a direct **.zip download link**.
 
-> 💡 To get the link: find the config's download button on its host page, then **right-click (or long-press) → Copy Link Address**. Paste that URL into the app and tap **Sync Files & Refresh**.
+> ðŸ’¡ To get the link: find the config's download button on its host page, then **right-click (or long-press) â†’ Copy Link Address**. Paste that URL into the app and tap **Sync Files & Refresh**.
 
 </details>
 
@@ -141,7 +142,7 @@ Switch the repository source to **Custom Online Repository** and paste in a dire
 
 Switch the repository source to **Local Repository** and select a folder containing your `.ini` files.
 
-> ⚠️ Android's scoped storage rules mean you must pick a **specific sub-folder** (e.g. a Downloads folder or a dedicated configs folder) - selecting the root of Internal Storage will be rejected by the system picker.
+> âš ï¸ Android's scoped storage rules mean you must pick a **specific sub-folder** (e.g. a Downloads folder or a dedicated configs folder) - selecting the root of Internal Storage will be rejected by the system picker.
 
 </details>
 
@@ -158,7 +159,7 @@ Switch the repository source to **Local Repository** and select a folder contain
 
 ---
 
-## 💻 Technical Stack
+## ðŸ’» Technical Stack
 
 - **Language:** Kotlin
 - **UI Framework:** Jetpack Compose (Material 3)
@@ -167,7 +168,7 @@ Switch the repository source to **Local Repository** and select a folder contain
 
 ---
 
-## 🤖 AI Knowledge Base & Documentation Wiki
+## ðŸ¤– AI Knowledge Base & Documentation Wiki
 
 The documentation wiki located in `app/src/main/assets/docs/` serves as both an offline in-app manual and the hosted GitHub Pages documentation site.
 
